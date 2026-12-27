@@ -108,7 +108,7 @@ namespace SixLabors.ImageSharp.ColorSpaces.Conversion
                 M22 = 1.5512F,
                 M23 = 0.0406F,
                 M31 = 0.0008F,
-                M32 = 0.239F,
+                M32 = 0.0239F,
                 M33 = 0.9753F,
                 M44 = 1F
             });
